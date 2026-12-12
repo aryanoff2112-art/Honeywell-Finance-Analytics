@@ -1,4 +1,4 @@
-# Honeywell Operations Finance & Budget Forecasting Dashboard
+# Honeywell's inspired Operations Finance & Budget Forecasting Dashboard
 
 > **All transaction, budget and vendor data in this project is synthetic.** Only the three business-segment names come from public Honeywell information. Nothing here is actual Honeywell financial data.
 
