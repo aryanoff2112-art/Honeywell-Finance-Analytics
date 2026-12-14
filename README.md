@@ -3,7 +3,7 @@
 > **All transaction, budget and vendor data in this project is synthetic.** Only the three business-segment names come from public Honeywell information, Nothing here is actual Honeywell financial data.
 
 ## Project overview
-An Excel-based financial reporting system that a finance team could use to monitor departmental spend, compare actuals with budgets, flag cost overruns and forecast year-end expenditure. Built as a portfolio project for a finance internship.
+An Excel-based financial reporting system that a finance team could use to:- monitor departmental spend, compare actuals with budgets, flag cost overruns and forecast year-end expenditure. Built as a portfolio project for a finance internship.
 
 ## Business problem
 Each month the finance team needs to know: Are departments over budget? Which segment spends most? Which categories are rising? How much budget is left? What will year-end spend look like? Which cost centres need attention?
